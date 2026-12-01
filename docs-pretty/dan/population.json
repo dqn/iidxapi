@@ -1,0 +1,797 @@
+[
+  {
+    "version": 27,
+    "sp": [
+      {
+        "grade": "七級",
+        "count": 758
+      },
+      {
+        "grade": "六級",
+        "count": 685
+      },
+      {
+        "grade": "五級",
+        "count": 550
+      },
+      {
+        "grade": "四級",
+        "count": 570
+      },
+      {
+        "grade": "三級",
+        "count": 486
+      },
+      {
+        "grade": "二級",
+        "count": 356
+      },
+      {
+        "grade": "一級",
+        "count": 554
+      },
+      {
+        "grade": "初段",
+        "count": 1124
+      },
+      {
+        "grade": "二段",
+        "count": 800
+      },
+      {
+        "grade": "三段",
+        "count": 1300
+      },
+      {
+        "grade": "四段",
+        "count": 1023
+      },
+      {
+        "grade": "五段",
+        "count": 3066
+      },
+      {
+        "grade": "六段",
+        "count": 7297
+      },
+      {
+        "grade": "七段",
+        "count": 5954
+      },
+      {
+        "grade": "八段",
+        "count": 12100
+      },
+      {
+        "grade": "九段",
+        "count": 4366
+      },
+      {
+        "grade": "十段",
+        "count": 6402
+      },
+      {
+        "grade": "中伝",
+        "count": 6846
+      },
+      {
+        "grade": "皆伝",
+        "count": 5225
+      }
+    ],
+    "dp": [
+      {
+        "grade": "七級",
+        "count": 145
+      },
+      {
+        "grade": "六級",
+        "count": 101
+      },
+      {
+        "grade": "五級",
+        "count": 85
+      },
+      {
+        "grade": "四級",
+        "count": 113
+      },
+      {
+        "grade": "三級",
+        "count": 127
+      },
+      {
+        "grade": "二級",
+        "count": 85
+      },
+      {
+        "grade": "一級",
+        "count": 98
+      },
+      {
+        "grade": "初段",
+        "count": 402
+      },
+      {
+        "grade": "二段",
+        "count": 280
+      },
+      {
+        "grade": "三段",
+        "count": 197
+      },
+      {
+        "grade": "四段",
+        "count": 261
+      },
+      {
+        "grade": "五段",
+        "count": 391
+      },
+      {
+        "grade": "六段",
+        "count": 1188
+      },
+      {
+        "grade": "七段",
+        "count": 1488
+      },
+      {
+        "grade": "八段",
+        "count": 1060
+      },
+      {
+        "grade": "九段",
+        "count": 1447
+      },
+      {
+        "grade": "十段",
+        "count": 562
+      },
+      {
+        "grade": "中伝",
+        "count": 605
+      },
+      {
+        "grade": "皆伝",
+        "count": 664
+      }
+    ]
+  },
+  {
+    "version": 28,
+    "sp": [
+      {
+        "grade": "七級",
+        "count": 828
+      },
+      {
+        "grade": "六級",
+        "count": 651
+      },
+      {
+        "grade": "五級",
+        "count": 317
+      },
+      {
+        "grade": "四級",
+        "count": 348
+      },
+      {
+        "grade": "三級",
+        "count": 546
+      },
+      {
+        "grade": "二級",
+        "count": 308
+      },
+      {
+        "grade": "一級",
+        "count": 713
+      },
+      {
+        "grade": "初段",
+        "count": 590
+      },
+      {
+        "grade": "二段",
+        "count": 644
+      },
+      {
+        "grade": "三段",
+        "count": 1166
+      },
+      {
+        "grade": "四段",
+        "count": 782
+      },
+      {
+        "grade": "五段",
+        "count": 2671
+      },
+      {
+        "grade": "六段",
+        "count": 5892
+      },
+      {
+        "grade": "七段",
+        "count": 5166
+      },
+      {
+        "grade": "八段",
+        "count": 11522
+      },
+      {
+        "grade": "九段",
+        "count": 4147
+      },
+      {
+        "grade": "十段",
+        "count": 5041
+      },
+      {
+        "grade": "中伝",
+        "count": 6986
+      },
+      {
+        "grade": "皆伝",
+        "count": 4934
+      }
+    ],
+    "dp": [
+      {
+        "grade": "七級",
+        "count": 134
+      },
+      {
+        "grade": "六級",
+        "count": 74
+      },
+      {
+        "grade": "五級",
+        "count": 61
+      },
+      {
+        "grade": "四級",
+        "count": 107
+      },
+      {
+        "grade": "三級",
+        "count": 88
+      },
+      {
+        "grade": "二級",
+        "count": 56
+      },
+      {
+        "grade": "一級",
+        "count": 109
+      },
+      {
+        "grade": "初段",
+        "count": 325
+      },
+      {
+        "grade": "二段",
+        "count": 160
+      },
+      {
+        "grade": "三段",
+        "count": 227
+      },
+      {
+        "grade": "四段",
+        "count": 289
+      },
+      {
+        "grade": "五段",
+        "count": 413
+      },
+      {
+        "grade": "六段",
+        "count": 1087
+      },
+      {
+        "grade": "七段",
+        "count": 1349
+      },
+      {
+        "grade": "八段",
+        "count": 1337
+      },
+      {
+        "grade": "九段",
+        "count": 893
+      },
+      {
+        "grade": "十段",
+        "count": 718
+      },
+      {
+        "grade": "中伝",
+        "count": 571
+      },
+      {
+        "grade": "皆伝",
+        "count": 574
+      }
+    ]
+  },
+  {
+    "version": 29,
+    "sp": [
+      {
+        "grade": "七級",
+        "count": 641
+      },
+      {
+        "grade": "六級",
+        "count": 462
+      },
+      {
+        "grade": "五級",
+        "count": 575
+      },
+      {
+        "grade": "四級",
+        "count": 354
+      },
+      {
+        "grade": "三級",
+        "count": 392
+      },
+      {
+        "grade": "二級",
+        "count": 456
+      },
+      {
+        "grade": "一級",
+        "count": 662
+      },
+      {
+        "grade": "初段",
+        "count": 835
+      },
+      {
+        "grade": "二段",
+        "count": 710
+      },
+      {
+        "grade": "三段",
+        "count": 1101
+      },
+      {
+        "grade": "四段",
+        "count": 684
+      },
+      {
+        "grade": "五段",
+        "count": 2499
+      },
+      {
+        "grade": "六段",
+        "count": 5859
+      },
+      {
+        "grade": "七段",
+        "count": 4185
+      },
+      {
+        "grade": "八段",
+        "count": 12362
+      },
+      {
+        "grade": "九段",
+        "count": 5038
+      },
+      {
+        "grade": "十段",
+        "count": 4915
+      },
+      {
+        "grade": "中伝",
+        "count": 6999
+      },
+      {
+        "grade": "皆伝",
+        "count": 5400
+      }
+    ],
+    "dp": [
+      {
+        "grade": "七級",
+        "count": 138
+      },
+      {
+        "grade": "六級",
+        "count": 84
+      },
+      {
+        "grade": "五級",
+        "count": 90
+      },
+      {
+        "grade": "四級",
+        "count": 120
+      },
+      {
+        "grade": "三級",
+        "count": 121
+      },
+      {
+        "grade": "二級",
+        "count": 70
+      },
+      {
+        "grade": "一級",
+        "count": 96
+      },
+      {
+        "grade": "初段",
+        "count": 362
+      },
+      {
+        "grade": "二段",
+        "count": 219
+      },
+      {
+        "grade": "三段",
+        "count": 153
+      },
+      {
+        "grade": "四段",
+        "count": 283
+      },
+      {
+        "grade": "五段",
+        "count": 413
+      },
+      {
+        "grade": "六段",
+        "count": 1108
+      },
+      {
+        "grade": "七段",
+        "count": 1337
+      },
+      {
+        "grade": "八段",
+        "count": 1490
+      },
+      {
+        "grade": "九段",
+        "count": 934
+      },
+      {
+        "grade": "十段",
+        "count": 948
+      },
+      {
+        "grade": "中伝",
+        "count": 292
+      },
+      {
+        "grade": "皆伝",
+        "count": 624
+      }
+    ]
+  },
+  {
+    "version": 30,
+    "sp": [
+      {
+        "grade": "七級",
+        "count": 656
+      },
+      {
+        "grade": "六級",
+        "count": 348
+      },
+      {
+        "grade": "五級",
+        "count": 616
+      },
+      {
+        "grade": "四級",
+        "count": 310
+      },
+      {
+        "grade": "三級",
+        "count": 402
+      },
+      {
+        "grade": "二級",
+        "count": 699
+      },
+      {
+        "grade": "一級",
+        "count": 508
+      },
+      {
+        "grade": "初段",
+        "count": 667
+      },
+      {
+        "grade": "二段",
+        "count": 551
+      },
+      {
+        "grade": "三段",
+        "count": 1279
+      },
+      {
+        "grade": "四段",
+        "count": 1132
+      },
+      {
+        "grade": "五段",
+        "count": 2317
+      },
+      {
+        "grade": "六段",
+        "count": 5895
+      },
+      {
+        "grade": "七段",
+        "count": 3487
+      },
+      {
+        "grade": "八段",
+        "count": 12746
+      },
+      {
+        "grade": "九段",
+        "count": 4520
+      },
+      {
+        "grade": "十段",
+        "count": 7363
+      },
+      {
+        "grade": "中伝",
+        "count": 4718
+      },
+      {
+        "grade": "皆伝",
+        "count": 5536
+      }
+    ],
+    "dp": [
+      {
+        "grade": "七級",
+        "count": 116
+      },
+      {
+        "grade": "六級",
+        "count": 52
+      },
+      {
+        "grade": "五級",
+        "count": 79
+      },
+      {
+        "grade": "四級",
+        "count": 105
+      },
+      {
+        "grade": "三級",
+        "count": 89
+      },
+      {
+        "grade": "二級",
+        "count": 48
+      },
+      {
+        "grade": "一級",
+        "count": 92
+      },
+      {
+        "grade": "初段",
+        "count": 345
+      },
+      {
+        "grade": "二段",
+        "count": 235
+      },
+      {
+        "grade": "三段",
+        "count": 139
+      },
+      {
+        "grade": "四段",
+        "count": 233
+      },
+      {
+        "grade": "五段",
+        "count": 408
+      },
+      {
+        "grade": "六段",
+        "count": 1066
+      },
+      {
+        "grade": "七段",
+        "count": 1292
+      },
+      {
+        "grade": "八段",
+        "count": 1624
+      },
+      {
+        "grade": "九段",
+        "count": 699
+      },
+      {
+        "grade": "十段",
+        "count": 960
+      },
+      {
+        "grade": "中伝",
+        "count": 291
+      },
+      {
+        "grade": "皆伝",
+        "count": 650
+      }
+    ]
+  },
+  {
+    "version": 31,
+    "sp": [
+      {
+        "grade": "七級",
+        "count": 498
+      },
+      {
+        "grade": "六級",
+        "count": 380
+      },
+      {
+        "grade": "五級",
+        "count": 649
+      },
+      {
+        "grade": "四級",
+        "count": 232
+      },
+      {
+        "grade": "三級",
+        "count": 307
+      },
+      {
+        "grade": "二級",
+        "count": 521
+      },
+      {
+        "grade": "一級",
+        "count": 543
+      },
+      {
+        "grade": "初段",
+        "count": 718
+      },
+      {
+        "grade": "二段",
+        "count": 527
+      },
+      {
+        "grade": "三段",
+        "count": 837
+      },
+      {
+        "grade": "四段",
+        "count": 1920
+      },
+      {
+        "grade": "五段",
+        "count": 1456
+      },
+      {
+        "grade": "六段",
+        "count": 5679
+      },
+      {
+        "grade": "七段",
+        "count": 2606
+      },
+      {
+        "grade": "八段",
+        "count": 11215
+      },
+      {
+        "grade": "九段",
+        "count": 4172
+      },
+      {
+        "grade": "十段",
+        "count": 7279
+      },
+      {
+        "grade": "中伝",
+        "count": 4438
+      },
+      {
+        "grade": "皆伝",
+        "count": 5244
+      }
+    ],
+    "dp": [
+      {
+        "grade": "七級",
+        "count": 118
+      },
+      {
+        "grade": "六級",
+        "count": 85
+      },
+      {
+        "grade": "五級",
+        "count": 72
+      },
+      {
+        "grade": "四級",
+        "count": 82
+      },
+      {
+        "grade": "三級",
+        "count": 81
+      },
+      {
+        "grade": "二級",
+        "count": 38
+      },
+      {
+        "grade": "一級",
+        "count": 104
+      },
+      {
+        "grade": "初段",
+        "count": 322
+      },
+      {
+        "grade": "二段",
+        "count": 185
+      },
+      {
+        "grade": "三段",
+        "count": 157
+      },
+      {
+        "grade": "四段",
+        "count": 218
+      },
+      {
+        "grade": "五段",
+        "count": 358
+      },
+      {
+        "grade": "六段",
+        "count": 913
+      },
+      {
+        "grade": "七段",
+        "count": 1172
+      },
+      {
+        "grade": "八段",
+        "count": 1370
+      },
+      {
+        "grade": "九段",
+        "count": 616
+      },
+      {
+        "grade": "十段",
+        "count": 664
+      },
+      {
+        "grade": "中伝",
+        "count": 577
+      },
+      {
+        "grade": "皆伝",
+        "count": 617
+      }
+    ]
+  }
+]

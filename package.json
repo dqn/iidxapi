@@ -4,14 +4,16 @@
   "description": "beatmania IIDX API",
   "type": "module",
   "scripts": {
-    "scrape": "npm run scrape:infinitas:music && npm run scrape:sp11:normal && npm run scrape:sp11:hard && npm run scrape:sp12:normal && npm run scrape:sp12:hard",
+    "scrape": "npm run scrape:infinitas:music && npm run scrape:sp11:normal && npm run scrape:sp11:hard && npm run scrape:sp12:normal && npm run scrape:sp12:hard && npm run scrape:dan:population",
     "scrape:infinitas:music": "tsx src/scrape/infinitas/music.ts",
+    "scrape:dan:population": "tsx src/scrape/dan/population.ts",
     "scrape:sp11:normal": "tsx src/scrape/sp11/normal.ts",
     "scrape:sp11:hard": "tsx src/scrape/sp11/hard.ts",
     "scrape:sp12:normal": "tsx src/scrape/sp12/normal.ts",
     "scrape:sp12:hard": "tsx src/scrape/sp12/hard.ts",
     "fix": "prettier --write .",
     "lint": "tsc --noEmit",
+    "test": "tsx --test src/scrape/dan/lib.test.ts",
     "check:duplicates": "tsx src/scrape/infinitas/checkDuplicates.ts"
   },
   "keywords": [],
