@@ -54,14 +54,32 @@ Hard:
 
 https://dqn.github.io/iidxapi/sp12/hard.json
 
+### Dan Population
+
+Get the number of players per dan (段位) in each arcade version, from the official 段位認定者総覧. Each player counts once, at their highest dan. Only versions whose official site serves the 段位認定者総覧 are included (27 HEROIC VERSE to 31 EPOLIS); later versions are added automatically if the official site starts serving it.
+
+https://dqn.github.io/iidxapi/dan/population.json
+
+```json
+[
+  {
+    "version": 31,
+    "sp": [{ "grade": "七級", "count": 498 }],
+    "dp": [{ "grade": "七級", "count": 118 }]
+  }
+]
+```
+
 ## Update Frequency
 
 - INFINITAS Music List: Every hour at :00
 - SP☆11/12 Difficulty Tables: Every hour at :30
+- Dan Population: Every day at 22:15 UTC (07:15 JST)
 
 ## Data Sources
 
 - https://p.eagate.573.jp/game/infinitas/2/music/index.html
+- https://p.eagate.573.jp/game/2dx/31/ranking/dani.html (and the same page of each version)
 - https://w.atwiki.jp/bemani2sp11/pages/22.html
 - https://w.atwiki.jp/bemani2sp11/pages/21.html
 - https://w.atwiki.jp/bemani2sp11/pages/19.html
